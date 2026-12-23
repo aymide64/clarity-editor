@@ -1,6 +1,8 @@
-# clarity-editor
+# clarity-editor: a free, open-source Grammarly alternative for Claude, Cursor, and AI agents
 
-**A Claude skill that edits your writing without rewriting you.**
+**An agent skill that proofreads and edits your writing without rewriting you.**
+Get grammar fixes, clearer sentences, and an explanation of each key change, right
+inside the AI agent you already use. No extra app or subscription to buy.
 
 Ask an AI to "improve" a paragraph and you often get someone else's paragraph:
 new claims, a new tone, and words you would never use. `clarity-editor` gives

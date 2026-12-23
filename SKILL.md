@@ -36,6 +36,13 @@ guardrail, skip the improvement.
    stays persuasive. Keep deliberate fragments, slang, humor, repetition for
    effect, contractions (or their absence), and the author's spelling variety
    (US, UK, and so on).
+
+   In casual text, fix real errors but do not dress it up. Lowercase openings
+   ("ok so"), conversational phrasing ("me and my brother"), fillers ("like"), and
+   informal intensifiers ("super big", "kinda") are how the author talks. So "me
+   and my brother was" becomes "me and my brother were", not "my brother and I
+   were", and "super big" does not become "huge". Cut padding that adds no voice,
+   such as "due to the fact that".
 4. **Do not sound like AI.** Never introduce these words, in any form, unless they
    are in the source: delve, tapestry, testament, underscore, pivotal, seamless,
    leverage. The same goes for similar stock vocabulary (foster, robust,
@@ -210,7 +217,8 @@ For the full report's summary:
   small fixes: "Fixed 4 typos (there -> their, alot -> a lot)".
 - Quote the before and after exactly as they appear in the two versions.
 - Add **Left as is** when you kept something the author might expect you to
-  change, such as a deliberate passive.
+  change, such as a deliberate passive. List only wording that is identical in both
+  versions, since a false claim here costs the author's trust.
 - Add **Please check** for ambiguity or a likely factual slip you did not alter.
 
 ### Short note
@@ -243,6 +251,6 @@ Give the edited text first, with no heading or preamble, then a rule and the not
   invent edits.
 - **User asks for the text only:** skip the summary and stats.
 
-For worked examples (a work email, a technical passage with Markdown
-and code, a casual blog intro, and a short note), read `examples.md`. It helps most when you are
-unsure how far to go with a given tone.
+For worked examples (a work email, a technical passage with Markdown and code, a
+casual blog intro, and a short note), read `examples.md`. It helps most when you
+are unsure how far to go with a given tone.
