@@ -1,12 +1,13 @@
 # Examples
 
-Three before-and-after benchmarks. Each shows the source text, then the output in
+Three before-and-after benchmarks, plus one in short note mode. Each shows the source text, then the output in
 the format that `SKILL.md` defines. Word counts match `wc -w`. The people,
 companies, and figures are made up.
 
 1. [Messy work email](#1-messy-work-email)
 2. [Wordy technical passage](#2-wordy-technical-passage)
 3. [Casual blog intro](#3-casual-blog-intro)
+4. [Short note mode](#4-short-note-mode)
 
 ---
 
@@ -145,3 +146,21 @@ In this post I'll explain how I brought my sad little starter back to life, and 
 ### Stats
 
 Original: 170 words | Edited: 136 words | 20% reduction
+
+---
+
+## 4. Short note mode
+
+**Prompt:** "Proofread this, short note."
+
+### Original
+
+In order to get ready for the audit, a review of all vendor contracts was conducted by Lena. Two of them is missing signatures, and they needs to be fixed prior to Monday.
+
+### Output
+
+To get ready for the audit, Lena reviewed all vendor contracts. Two of them are missing signatures and need to be fixed before Monday.
+
+---
+
+**Note:** Made the first sentence active ("a review of all vendor contracts was conducted by Lena" -> "Lena reviewed all vendor contracts") and fixed agreement ("is" -> "are", "needs" -> "need"). 33 -> 24 words (27% shorter).

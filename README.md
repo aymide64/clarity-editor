@@ -84,12 +84,32 @@ overlays so they didn't cover the text, and added the labels at the top.
 
 ## What you get
 
-Every edit returns three things:
+By default, every edit returns three things:
 
 1. **Edited Text**: a clean revision, ready to use.
 2. **Edit Summary**: the key changes by category, each with a short
    `before -> after`, so you learn why the edit was made.
 3. **Stats**: original and edited word counts, and the percentage cut.
+
+### Short note mode
+
+Want the edit without the full report? Ask for a **short note**:
+
+> Proofread this, short note: ...
+
+You get the edited text, then a sentence or two on what changed and the word count.
+The editing rules are the same; only the report shrinks. If something needs your
+attention, a "Please check" line still appears. The mode stays on for the
+conversation until you ask for the full report.
+
+![The same draft edited with the full report and in short note mode](https://raw.githubusercontent.com/aymide64/clarity-editor/main/assets/report-modes.png)
+
+These are real replies from separate chats, so the edited wording differs slightly.
+In the short note, Claude's estimate of 75 to 53 words is off: the real count is 78
+to 55, still 29% shorter.
+
+Asking to "make this shorter" is different. That trims your writing and keeps the
+full report.
 
 ## Other ways to install
 
@@ -131,7 +151,8 @@ Claude picks the skill up from ordinary requests:
 - "Cut the fluff from `docs/intro.md`."
 - "Just fix the typos, nothing else."
 
-In Claude Code you can also call it directly with `/clarity-editor`.
+In Claude Code you can also call it directly with `/clarity-editor`, or
+`/clarity-editor short` for short note mode.
 
 ## What it will and won't do
 
@@ -152,7 +173,7 @@ you send anything important.
 | File | Purpose |
 | --- | --- |
 | `SKILL.md` | The instructions Claude follows |
-| `examples.md` | Three full before-and-after benchmarks |
+| `examples.md` | Worked examples in both report modes |
 | `assets/` | Screenshots used on this page |
 | `README.md` | This page |
 | `LICENSE` | MIT License |

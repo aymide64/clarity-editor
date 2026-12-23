@@ -5,7 +5,7 @@ description: >-
   Edit and proofread existing text for correctness, clarity, conciseness, active
   voice, and strong verbs while keeping the author's voice, facts, and formatting.
   Returns the edited text, a categorized summary of changes with before/after
-  examples, and word-count stats. Use this skill whenever the user shares or
+  examples, and word-count stats, or just a short note in short note mode. Use this skill whenever the user shares or
   points to writing and asks to edit, proofread, polish, tighten, shorten, trim,
   clean up, copyedit, revise, or improve it, or asks to fix grammar, spelling,
   punctuation, wordiness, passive voice, or awkward phrasing. Also use it for
@@ -169,6 +169,20 @@ text may shrink by 0%.
 
 ## Output format
 
+There are two report modes. The mode changes only what you say about the edit. The
+guardrails and every workflow step apply in full to both, so the edited text should
+be the same either way.
+
+- **Full report** is the default.
+- **Short note** is for users who ask for a lighter report: "short note", "short
+  mode", "quick pass", "keep the explanation brief", or `/clarity-editor short`.
+  Once chosen, keep using it in the conversation until they ask for the full report.
+
+A request to shorten the text ("make this shorter", "cut it down") is about the
+writing, not the report. Edit harder for length and still give the full report.
+
+### Full report
+
 Use these three sections in this order, with no preamble:
 
 ````markdown
@@ -188,7 +202,7 @@ Use these three sections in this order, with no preamble:
 Original: X words | Edited: Y words | Z% reduction
 ````
 
-For the summary:
+For the full report's summary:
 
 - Include only categories that apply. Add **Strong Verbs**, **Word Choice**,
   **Readability**, or **Tone** when useful.
@@ -199,17 +213,36 @@ For the summary:
   change, such as a deliberate passive.
 - Add **Please check** for ambiguity or a likely factual slip you did not alter.
 
-Adapt when needed:
+### Short note
+
+Give the edited text first, with no heading or preamble, then a rule and the note:
+
+````markdown
+[The full revision, ready to use.]
+
+---
+
+**Note:** [The main changes, in one or two plain sentences.] X -> Y words (Z% shorter).
+````
+
+- Name the changes that matter most and quote one or two short examples. Skip
+  categories, bullets, and minor fixes.
+- Keep the note under about 40 words, so it stays quicker to read than the edit.
+- If you flagged an ambiguity or a likely factual slip, add one line: "**Please
+  check:** ...". Never drop this to save space, because the user cannot see a
+  problem you noticed and left out.
+
+### Adapting either mode
 
 - **Markdown source:** if the user will paste the raw Markdown elsewhere, put the
   edited text in a fenced block with a fence longer than any fence inside it.
 - **Files:** if the user asked you to edit a file, write the revision to it, then
-  replace the Edited Text section with the file path and give the other two
-  sections as usual. If they only asked for feedback, do not change the file.
+  give the file path in place of the edited text, followed by the rest of the
+  report as usual. If they only asked for feedback, do not change the file.
 - **Already clean text:** return it unchanged and say so in one line. Do not
   invent edits.
 - **User asks for the text only:** skip the summary and stats.
 
-For three full worked examples (a work email, a technical passage with Markdown
-and code, and a casual blog intro), read `examples.md`. It helps most when you are
+For worked examples (a work email, a technical passage with Markdown
+and code, a casual blog intro, and a short note), read `examples.md`. It helps most when you are
 unsure how far to go with a given tone.
