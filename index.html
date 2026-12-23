@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grammarly Alternative for AI Agents | clarity-editor</title>
+<meta name="description" content="clarity-editor is a free, open-source Grammarly alternative for Claude Code, Cursor, and other AI agents. It fixes your writing and keeps your voice.">
+<link rel="canonical" href="https://aymide64.github.io/clarity-editor/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="A Grammarly alternative for AI agents that keeps your voice">
+<meta property="og:description" content="A free, open-source skill that proofreads and edits your writing inside Claude Code, Cursor, and other AI agents.">
+<meta property="og:url" content="https://aymide64.github.io/clarity-editor/">
+<meta property="og:image" content="https://aymide64.github.io/clarity-editor/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"clarity-editor","description":"A free, open-source agent skill that proofreads and edits writing while keeping the author's voice, facts, and formatting.","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows, macOS, Linux","softwareVersion":"1.1.1","url":"https://aymide64.github.io/clarity-editor/","downloadUrl":"https://github.com/aymide64/clarity-editor/releases/latest","license":"https://opensource.org/license/mit","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<header class="rail">
+  <a class="name" href="#main">clarity-editor</a>
+  <nav aria-label="Page">
+    <a href="#does">What it does</a>
+    <a href="#tested">Tests</a>
+    <a href="#compare">Compare</a>
+    <a href="#install">Install</a>
+    <a href="https://github.com/aymide64/clarity-editor">GitHub</a>
+  </nav>
+  <small>Free and open source<br>MIT License</small>
+</header>
+
+<main id="main">
+<section class="hero">
+  <h1>A Grammarly alternative for AI agents that keeps your voice</h1>
+  <p class="lead">clarity-editor is a free skill that proofreads and tightens your writing inside Claude Code, Cursor, and other agents.</p>
+  <div class="command">
+    <div class="cmd"><code id="cmd">npx skills add aymide64/clarity-editor</code><button type="button" id="copy" hidden>Copy</button></div>
+    <a href="#install">Use it in the Claude app</a>
+  </div>
+  <figure class="sheet">
+    <figcaption>One sentence from a work email, edited by the skill&rsquo;s rules</figcaption>
+    <p class="draft"><del>Due to the fact that there was a delay with the vendor</del> <ins>Because of a vendor delay</ins>, we <del>was not able to</del> <ins>couldn&rsquo;t</ins> start testing until Thursday, <del>which means that</del> <ins>so</ins> the launch <del>date is going to have to be moved</del> <ins>has to move</ins> from March 3 to March 10.</p>
+    <div class="clean">
+      <span class="muted">Result</span>
+      <p>Because of a vendor delay, we couldn&rsquo;t start testing until Thursday, so the launch has to move from March 3 to March 10.</p>
+      <span class="muted">Length</span>
+      <p>40 words down to 23. Both dates and the reason are still there.</p>
+    </div>
+  </figure>
+</section>
+
+<section class="say">
+  <p>Ask an AI to improve a paragraph and you often get someone else&rsquo;s paragraph back. This skill has it work like a copyeditor, who needs a reason for every change.</p>
+</section>
+
+<section class="pin" id="does">
+  <h2>What it does</h2>
+  <div class="items">
+    <div><h3>Fixes real errors</h3><p>Grammar, spelling, and punctuation, including the slips a spellchecker misses.</p><p class="pair"><del>a decision needs to be made in regards to weather we keep</del> <ins>we also need to decide whether to keep</ins></p></div>
+    <div><h3>Cuts padding</h3><p>Wordy phrases and repeats go. Your qualifiers stay, so &ldquo;may suggest&rdquo; never hardens into &ldquo;proves&rdquo;.</p><p class="pair"><del>over the course of a period of 30 days</del> <ins>over 30 days</ins></p></div>
+    <div><h3>Leaves your voice alone</h3><p>Casual writing stays casual. If you write &ldquo;ok so me and my brother&rdquo;, that is how it should come back.</p><p class="pair">ok so me and my brother <del>was</del> <ins>were</ins> at the beach</p></div>
+    <div><h3>Protects code and links</h3><p>Code blocks, URLs, and technical terms are off limits, so you can use it on a README or design doc.</p></div>
+    <div><h3>Explains the edits</h3><p>You get the key changes by category, with word counts before and after. Ask for a &ldquo;short note&rdquo; if you only want the text and a line on what changed.</p></div>
+  </div>
+</section>
+
+<section class="tests" id="tested">
+  <h2>Claude with and without it</h2>
+  <p>We gave Claude the same draft in two separate chats on December 23, 2026. One chat had the skill&rsquo;s instructions attached. These are the replies.</p>
+  <figure>
+    <a href="test-2.webp"><img src="test-2.webp" width="1524" height="827" loading="lazy" alt="Two Claude replies to a casual post. Without the skill, the opening becomes OK, so I finally. With the skill, it stays ok so I finally."></a>
+    <figcaption>A casual post. With the skill, &ldquo;ok so I finally&rdquo;, &ldquo;it kinda wrecked me&rdquo;, and &ldquo;6 times&rdquo; came back as written. Select the image to see it full size.</figcaption>
+  </figure>
+  <figure>
+    <a href="test-1.webp"><img src="test-1.webp" width="1524" height="1042" loading="lazy" alt="Two Claude replies to a work update. Without the skill, the signup page was changed becomes we changed the signup page. With the skill, the wording stays."></a>
+    <figcaption>A work update. The draft said &ldquo;the signup page was changed&rdquo;. Plain Claude wrote &ldquo;we changed the signup page&rdquo;, naming someone the draft did not. With the skill, the sentence kept its meaning.</figcaption>
+  </figure>
+  <p class="limits">This is two drafts with one run each, so treat it as a demonstration. Claude edits well by itself, and its plain versions were shorter. What the skill adds is control over what changes, and a list of what did.</p>
+</section>
+
+<section class="figs">
+  <h2>How much shorter</h2>
+  <dl>
+    <div><dt>Work email<br>193 words to 121</dt><dd>37%</dd></div>
+    <div><dt>Technical passage<br>163 words to 99</dt><dd>39%</dd></div>
+    <div><dt>Casual blog intro<br>170 words to 136</dt><dd>20%</dd></div>
+  </dl>
+  <p>These are the project&rsquo;s own worked examples, and you can <a href="https://github.com/aymide64/clarity-editor/blob/main/examples.md">read all three in full</a>. The blog intro shrinks least because most of its extra words are the author&rsquo;s voice.</p>
+</section>
+
+<section class="compare" id="compare">
+  <h2>clarity-editor or Grammarly?</h2>
+  <p>They suit different habits. If you want corrections as you type in your browser and other apps, use Grammarly. If you already write and edit with an AI agent, this puts the editing there.</p>
+  <div class="scroll" tabindex="0" role="region" aria-label="Comparison table">
+  <table>
+    <thead><tr><td></td><th scope="col">clarity-editor</th><th scope="col">Grammarly</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Where it works</th><td>Inside an AI agent, such as Claude Code</td><td>Browsers, desktop, and mobile</td></tr>
+      <tr><th scope="row">When it checks</th><td>When you ask</td><td>As you type</td></tr>
+      <tr><th scope="row">Price</th><td>Free. You need an AI agent, which may have its own cost</td><td>Free plan, with a paid Pro plan</td></tr>
+      <tr><th scope="row">Plagiarism check</th><td>No</td><td>Yes, on Pro</td></tr>
+      <tr><th scope="row">Editing rules</th><td>One open text file you can read and change</td><td>Set by Grammarly, with settings you can adjust</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note muted">Grammarly details checked December 23, 2026. See <a href="https://www.grammarly.com/plans">Grammarly&rsquo;s plans</a> for current features and prices.</p>
+</section>
+
+<section class="pin" id="install">
+  <h2>Install it</h2>
+  <div class="items">
+    <div><h3>Claude Code, Cursor, Codex, and other agents</h3><p>Run this in your project folder. It needs <a href="https://nodejs.org">Node.js</a>. Add <code>-g</code> to install it for every project.</p><pre><code>npx skills add aymide64/clarity-editor</code></pre></div>
+    <div><h3>The Claude app</h3><p><a href="https://github.com/aymide64/clarity-editor/releases/latest/download/clarity-editor.zip">Download the ZIP</a>. In Claude, open Customize, then Skills, select +, and upload it as a skill.</p></div>
+    <div><h3>Then ask as you normally would</h3><p>&ldquo;Proofread this email before I send it.&rdquo; &ldquo;Cut the fluff from docs/intro.md.&rdquo; &ldquo;Just fix the typos.&rdquo;</p></div>
+  </div>
+</section>
+
+<section class="pin" id="questions">
+  <h2>Questions</h2>
+  <div>
+    <details open><summary>Is it really free?</summary><p>Yes. The skill is open source under the MIT License. You still need an AI agent to run it, and that may be a paid product.</p></details>
+    <details><summary>Does it work outside Claude?</summary><p>The installer supports Cursor, Codex, and other agents that read skills. So far we have tested the editing only in Claude, so results elsewhere may differ.</p></details>
+    <details><summary>Where does my writing go?</summary><p>The skill is a set of written instructions with no server or scripts of its own. Your text goes wherever your AI agent already sends it.</p></details>
+    <details><summary>Can it make mistakes?</summary><p>Yes. These are instructions to a language model, so read the result before you send anything important.</p></details>
+    <details><summary>Is it made by Grammarly?</summary><p>No. It is an independent project, not affiliated with or endorsed by Grammarly or Anthropic.</p></details>
+  </div>
+</section>
+
+<section class="close">
+  <h2>Try it on your next email</h2>
+  <a class="btn" href="#install">Install the skill</a>
+</section>
+
+<footer>
+  <a href="https://github.com/aymide64/clarity-editor">Source on GitHub</a>
+  <a href="https://github.com/aymide64/clarity-editor/issues">Report a bad edit</a>
+  <a href="https://github.com/aymide64/clarity-editor/releases">Releases</a>
+  <a href="https://github.com/aymide64/clarity-editor/blob/main/LICENSE">MIT License</a>
+  <p>Grammarly is a trademark of its owner. This project is independent and not affiliated with Grammarly or Anthropic.</p>
+</footer>
+</main>
+</div>
+<script>
+(function(){var b=document.getElementById('copy');if(!navigator.clipboard)return;b.hidden=false;
+b.addEventListener('click',function(){navigator.clipboard.writeText(document.getElementById('cmd').textContent).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},2000)},function(){b.textContent='Select it'})})})();
+</script>
+</body>
+</html>
